@@ -51,9 +51,9 @@
       "../../LICENSE-MIT": "licenses/LICENSE-MIT",
       "../../LICENSE-APACHE": "licenses/LICENSE-APACHE"
     },
-    "copyright": "Copyright Reflex Hardware Security. MIT OR Apache-2.0; bundled Ghidra decompiler under Apache-2.0.",
+    "copyright": "Copyright hina-kura49. MIT OR Apache-2.0; bundled Ghidra decompiler under Apache-2.0.",
     "category": "DeveloperTool",
     "shortDescription": "See what is inside a Rust binary",
-    "homepage": "https://reflex-hs.github.io/mekiki/"
+    "homepage": "https://hina-kura49.github.io/mekiki/"
   }
 }
