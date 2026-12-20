@@ -55,4 +55,4 @@ cargo test
 
 MIT または Apache-2.0 のどちらかを選んで利用できます（[LICENSE-MIT](../LICENSE-MIT)、[LICENSE-APACHE](../LICENSE-APACHE)）。
 
-Mekiki は [Reflex Hardware Security](https://github.com/reflex-hs) が開発しています。Rust Project、Rust Foundation とは提携していません。
+Mekiki は [hina-kura49](https://github.com/hina-kura49) が開発しています。Rust Project、Rust Foundation とは提携していません。
